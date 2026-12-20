@@ -6,7 +6,6 @@ const Experience: React.FC<ExperienceProps> = () => {
     return (
         <div className="site-page-content">
             <h1>Experience</h1>
-            <h3>Internships & Practical Work</h3>
             <br />
             <div style={styles.headerContainer}>
                 <div style={styles.header}>
