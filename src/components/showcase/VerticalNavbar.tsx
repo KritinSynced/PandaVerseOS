@@ -35,6 +35,11 @@ const VerticalNavbar: React.FC<VerticalNavbarProps> = (props) => {
                 <Link containerStyle={styles.link} to="about" text="ABOUT" />
                 <Link
                     containerStyle={styles.link}
+                    to="tech-stack"
+                    text="TECH STACK"
+                />
+                <Link
+                    containerStyle={styles.link}
                     to="experience"
                     text="EXPERIENCE"
                 />

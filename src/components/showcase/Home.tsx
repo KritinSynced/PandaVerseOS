@@ -24,6 +24,11 @@ const Home: React.FC<HomeProps> = (props) => {
                 <Link containerStyle={styles.link} to="about" text="ABOUT" />
                 <Link
                     containerStyle={styles.link}
+                    to="tech-stack"
+                    text="TECH STACK"
+                />
+                <Link
+                    containerStyle={styles.link}
                     to="experience"
                     text="EXPERIENCE"
                 />
@@ -66,7 +71,8 @@ const styles: StyleSheetCSS = {
         justifyContent: 'center',
     },
     buttons: {
-        justifyContent: 'space-between',
+        justifyContent: 'center',
+        flexWrap: 'wrap',
     },
     image: {
         width: 800,
