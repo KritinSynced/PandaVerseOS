@@ -2,6 +2,7 @@ import React, { useEffect, useState, useCallback } from 'react';
 import colors from '../../constants/colors';
 import ghIcon from '../../assets/pictures/contact-gh.png';
 import inIcon from '../../assets/pictures/contact-in.png';
+import igIcon from '../../assets/pictures/contact-ig.png';
 
 export interface ContactProps {}
 
@@ -14,44 +15,20 @@ const validateEmail = (email: string) => {
 };
 
 interface SocialBoxProps {
-    icon?: string;
+    icon: string;
     link: string;
     label: string;
-    children?: React.ReactNode;
 }
 
-const SocialBox: React.FC<SocialBoxProps> = ({ link, icon, label, children }) => {
+const SocialBox: React.FC<SocialBoxProps> = ({ link, icon, label }) => {
     return (
         <a rel="noreferrer" target="_blank" href={link} aria-label={label}>
             <div className="big-button-container" style={styles.social}>
-                {children ? (
-                    children
-                ) : (
-                    <img src={icon} alt={label} style={styles.socialImage} />
-                )}
+                <img src={icon} alt={label} style={styles.socialImage} />
             </div>
         </a>
     );
 };
-
-const InstagramIcon: React.FC = () => (
-    <svg
-        width="32"
-        height="32"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="black"
-        strokeWidth="2.4"
-        strokeLinecap="square"
-        strokeLinejoin="miter"
-        style={styles.socialImage}
-        aria-hidden="true"
-    >
-        <rect x="3" y="3" width="18" height="18" rx="4" />
-        <circle cx="12" cy="12" r="4" />
-        <circle cx="17.5" cy="6.5" r="1" fill="black" stroke="none" />
-    </svg>
-);
 
 const Contact: React.FC<ContactProps> = (props) => {
     const [company, setCompany] = useState('');
@@ -148,11 +125,10 @@ const Contact: React.FC<ContactProps> = (props) => {
                         link={'https://www.linkedin.com/in/kritin-panda-697774308/'}
                     />
                     <SocialBox
+                        icon={igIcon}
                         label="Instagram"
                         link={'https://www.instagram.com/kritinpanda/'}
-                    >
-                        <InstagramIcon />
-                    </SocialBox>
+                    />
                 </div>
             </div>
             <div className="text-block">
